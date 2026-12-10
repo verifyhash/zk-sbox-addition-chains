@@ -1,5 +1,7 @@
 # ZK-Hash Inverse S-Boxes, Stark252 Inversion and secq256k1 Square Root — Constant-Time Addition Chains
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074435.svg)](https://doi.org/10.5281/zenodo.25074435)
+
 Author: **VerifyHash** (<https://verifyhash.com>)  
 Date: 2026
 
@@ -42,6 +44,10 @@ python3 verify.py
 ```
 
 Rebuilds every chain from 1, checks the exact exponent and the `S`/`M` counts, and checks 100 random field elements per chain (900 in total).
+
+## Cite
+
+VerifyHash (2026). *Constant-time addition chains for ZK-hash inverse S-boxes (x^(1/5), x^(1/7), x^(1/3)) and Stark252 / secq256k1 inversion and square root.* Zenodo. <https://doi.org/10.5281/zenodo.25074435>
 
 ## License
 
