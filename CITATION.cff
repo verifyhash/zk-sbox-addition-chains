@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these addition chains, please cite them as below."
+title: "Constant-time addition chains for ZK-hash inverse S-boxes (x^(1/5), x^(1/7), x^(1/3)) and Stark252 / secq256k1 inversion and square root"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/verifyhash/zk-sbox-addition-chains"
+url: "https://verifyhash.com/research/zk-sbox-addition-chains/"
+abstract: "Nine constant-time addition chains: x^(1/5), x^(1/7), x^(1/3) inverse S-boxes over BN254 Fr, BLS12-381 Fr, Pasta and Stark252, Stark252 inversion and the secq256k1 square root; each shorter than mmcloughlin/addchain v0.4.0; with a zero-dependency Python verifier."
+keywords:
+  - addition chain
+  - inverse S-box
+  - Rescue-Prime
+  - Anemoi
+  - Griffin
+  - BN254
+  - BLS12-381
+  - Pallas
+  - Vesta
+  - Stark252
+  - secq256k1
+  - constant-time
+  - zero-knowledge

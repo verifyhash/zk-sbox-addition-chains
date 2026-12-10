@@ -1,0 +1,39 @@
+{
+  "title": "Constant-time addition chains for ZK-hash inverse S-boxes (x^(1/5), x^(1/7), x^(1/3)) and Stark252 / secq256k1 inversion and square root",
+  "upload_type": "software",
+  "description": "<p>Nine constant-time addition chains: inverse power maps x^(1/5) and x^(1/7) over BN254 Fr and BLS12-381 Fr, x^(1/5) over Pallas Fp and Vesta Fp, x^(1/3) over the Stark252 field (the inverse S-boxes of Rescue-Prime / Anemoi / Griffin-style hashes), Stark252 inversion p - 2, and the secq256k1 square-root exponent (t-1)/2.</p><p>BN254 Fr x^(1/5): 295 = 251 S + 44 M (addchain v0.4.0 307 = 249 S + 58 M); BN254 Fr x^(1/7): 292 = 250 S + 42 M (addchain v0.4.0 301 = 247 S + 54 M); BLS12-381 Fr x^(1/5): 291 = 251 S + 40 M (addchain v0.4.0 305 = 250 S + 55 M); BLS12-381 Fr x^(1/7): 294 = 249 S + 45 M (addchain v0.4.0 305 = 247 S + 58 M); Pallas Fp (= Vesta Fr) x^(1/5): 279 = 253 S + 26 M (addchain v0.4.0 290 = 245 S + 45 M); Vesta Fp (= Pallas Fr) x^(1/5): 280 = 254 S + 26 M (addchain v0.4.0 290 = 245 S + 45 M); Stark252 Fp x^(1/3): 264 = 250 S + 14 M (addchain v0.4.0 266 = 248 S + 18 M); Stark252 Fp inversion: 262 = 250 S + 12 M (addchain v0.4.0 269 = 244 S + 25 M); secq256k1 Fp square root (Tonelli–Shanks): 280 = 248 S + 32 M (addchain v0.4.0 285 = 246 S + 39 M). Every chain is shorter than mmcloughlin/addchain v0.4.0. None is proved optimal.</p><p>Contents: .acc and step-list files per chain and a zero-dependency Python verifier (verify.py).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "addition chain",
+    "inverse S-box",
+    "Rescue-Prime",
+    "Anemoi",
+    "Griffin",
+    "BN254",
+    "BLS12-381",
+    "Pallas",
+    "Vesta",
+    "Stark252",
+    "secq256k1",
+    "constant-time",
+    "zero-knowledge"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://verifyhash.com/research/zk-sbox-addition-chains/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mmcloughlin/addchain",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0"
+}
