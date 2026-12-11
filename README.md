@@ -27,7 +27,11 @@ Operation counts as `S + M` (squarings + multiplications), with `0.8 S + M` in b
 | Stark252 Fp | inversion | p − 2 | **262 = 250 S + 12 M** (212.00) | 269 = 244 S + 25 M (220.20) | 444 = 251 S + 193 M | cheaper while S/M < 2.17 | `stark252_inv_250s_12m.acc` |
 | secq256k1 Fp | square root (Tonelli–Shanks) | (t − 1)/2 | **280 = 248 S + 32 M** (230.40) | 285 = 246 S + 39 M (235.80) | 437 = 248 S + 189 M | cheaper while S/M < 3.5 | `secq256k1_sqrt_248s_32m.acc` |
 
-Every chain is shorter than addchain's (2 to 14 operations). additionchains.com lists none of these exponents. None of the lengths is proved optimal.
+Every chain is shorter than addchain's (2 to 14 operations). Since 10 December 2026 all nine are listed at [additionchains.com](https://additionchains.com/LargeChains.html). None of the lengths is proved optimal.
+
+### Shorter chains since published
+
+On 10 December 2026, [additionchains.com](https://additionchains.com/LargeChains.html#seven-shorter-chains) (Neill Clift, with his Crouton search program and Codex) listed shorter chains for seven of these exponents: BLS12-381 Fr `x^(1/5)` `277 = 245 S + 32 M`, BLS12-381 Fr `x^(1/7)` `282 = 247 S + 35 M`, Pallas Fp `x^(1/5)` `276 = 250 S + 26 M`, Vesta Fp `x^(1/5)` `276 = 251 S + 25 M`, Stark252 `x^(1/3)` `261 = 250 S + 11 M`, Stark252 inversion `261 = 250 S + 11 M`, and the secq256k1 square-root helper `275 = 245 S + 30 M` (which reuses the first 271 steps of our [secp256k1 scalar-inversion chain](https://github.com/verifyhash/secp256k1-scalar-inv-282)). We checked all seven against the exponents in `verify.py`, and they pass. The chains in this repository are listed there as the earlier VerifyHash entries. The two BN254 Fr chains here are the ones listed.
 
 **Pasta naming.** Pallas has base field Fp and scalar field Fq; Vesta has them the other way round. `pallas_fr_inv5_*` works in **Pallas Fp** (= Vesta's scalar field) and `vesta_fr_inv5_*` works in **Vesta Fp** (= Pallas Fq). The file names are kept as first published; the exponents are checked by `verify.py`.
 
